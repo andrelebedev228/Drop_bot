@@ -1,0 +1,5 @@
+sqlalchemy
+aiogram
+bcrypt
+pydantic
+pydantic-settings
